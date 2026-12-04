@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings version="1">
+  <section id="service.mooviiptv">
+    <category id="setup" label="32000">
+      <group id="1">
+        <setting id="signin" type="action" label="32006">
+          <level>0</level>
+          <data>RunScript($ID,signin)</data>
+          <control type="button" format="action"/>
+        </setting>
+        <setting id="signout" type="action" label="32007">
+          <level>0</level>
+          <data>RunScript($ID,signout)</data>
+          <control type="button" format="action"/>
+        </setting>
+        <setting id="credential_file" type="path" label="32001" help="32002">
+          <level>2</level>
+          <default></default>
+          <constraints>
+            <allowempty>true</allowempty>
+            <writable>false</writable>
+          </constraints>
+          <control type="button" format="file">
+            <heading>32001</heading>
+            <mask>.json</mask>
+          </control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

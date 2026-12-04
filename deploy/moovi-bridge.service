@@ -1,0 +1,18 @@
+[Unit]
+Description=Moovi IPTV loopback bridge for Kodi
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+LoadCredential=moovi.json:/etc/moovi-bridge/moovi.json
+ExecStart=/usr/bin/python3 -B /opt/moovi-bridge/moovi_bridge.py
+Restart=no
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+TimeoutStopSec=30s
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="service.mooviiptv" name="Moovi IPTV Bridge" version="1.1.0" provider-name="MooviIPTV">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="account.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Local Moovi IPTV bridge for IPTV Simple Client</summary>
+    <description lang="en_GB">Companion service that serves a local playlist and guide to stock IPTV Simple Client. Sign in with an active Moovi subscription in the add-on settings.</description>
+    <platform>all</platform>
+  </extension>
+</addon>

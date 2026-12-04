@@ -1,0 +1,76 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#32000"
+msgid "Setup"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Legacy credential JSON file"
+msgstr ""
+
+msgctxt "#32002"
+msgid "For existing protected-file installations only. Native sign-in or sign-out overrides this file."
+msgstr ""
+
+msgctxt "#32003"
+msgid "Sign in from Moovi IPTV Bridge settings. Then reload IPTV Simple if needed."
+msgstr ""
+
+msgctxt "#32004"
+msgid "Cannot listen on 127.0.0.1:8787. Stop the standalone bridge at cutover or free the port, then restart Kodi."
+msgstr ""
+
+msgctxt "#32006"
+msgid "Sign in"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Sign out"
+msgstr ""
+
+msgctxt "#32008"
+msgid "Moovi client ID"
+msgstr ""
+
+msgctxt "#32009"
+msgid "Moovi password"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Signed in. Reload IPTV Simple to refresh the channel list and guide."
+msgstr ""
+
+msgctxt "#32012"
+msgid "Moovi did not complete sign-in. Check your account and credentials. The previous sign-in was not replaced."
+msgstr ""
+
+msgctxt "#32013"
+msgid "Could not safely access protected account storage. No account change was saved."
+msgstr ""
+
+msgctxt "#32014"
+msgid "Forget this device's Moovi session and stop serving the account? This does not sign out other devices."
+msgstr ""
+
+msgctxt "#32015"
+msgid "Signed out on this device. Stop any current stream and reload IPTV Simple to clear its cached view."
+msgstr ""
+
+msgctxt "#32016"
+msgid "The active Moovi profile is not supported. The previous sign-in was not replaced."
+msgstr ""
+
+msgctxt "#32017"
+msgid "Unable to contact Moovi securely. The previous sign-in was not replaced."
+msgstr ""
+
+msgctxt "#32018"
+msgid "The client ID or password is not valid. No sign-in request was sent."
+msgstr ""
+
+msgctxt "#32019"
+msgid "Another Moovi account action is already open. Finish or cancel it first."
+msgstr ""

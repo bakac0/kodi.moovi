@@ -1,0 +1,4 @@
+# The v1.1.0 ZIP contains the original CRLF bytes of provider_origin.py.
+# Keep that file byte-for-byte, and check out the rest of the text as LF.
+* text=auto eol=lf
+/kodi_addon/provider_origin.py -text !eol whitespace=cr-at-eol
